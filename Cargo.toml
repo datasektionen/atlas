@@ -16,6 +16,7 @@ askama_macros = "0.15.6"
 askama_web = { version = "0.15.2", features = ["actix-web-4"] }
 chrono = { version = "0.4.44", features = ["serde"] }
 comrak = "0.52.0"
+icalendar = { version = "0.17.13", features = ["chrono-tz", "recurrence"] }
 log = "0.4.29"
 markdown = "1.0.0"
 num-traits = "0.2.19"
